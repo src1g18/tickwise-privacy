@@ -1,8 +1,6 @@
 # TickWise — Terms of Use
 
-> **Draft for review — not yet effective.** Operator, contact address and support email confirmed on 7 December 2026. Before publication, complete the associated-data and backup-deletion checks, finalise the Privacy Policy, and verify that the app provides an accessible deletion-request route.
-
-Last revised: 7 December 2026
+Effective date: 7 December 2026
 
 ## 1. About TickWise and these terms
 
@@ -44,7 +42,7 @@ Refund requests are handled under the applicable store process and consumer law.
 
 ## 6. Your content, local storage and sync
 
-You retain ownership of your notes, drawings and other content. You permit us and our service providers to process that content only as needed to provide the features you use, subject to the Privacy Policy.
+You retain ownership of your notes and other content. You permit us and our service providers to process that content only as needed to provide the features you use, subject to the Privacy Policy.
 
 Locally stored content is not necessarily backed up online. Uninstalling the app, clearing app data or losing a device may remove local-only content. Sync requires a successful server acknowledgement; a pending or failed sync should not be treated as an online backup.
 
@@ -56,9 +54,9 @@ TickWise is a productivity tool, not a safety-critical or emergency alert system
 
 We aim to provide a reliable service, but maintenance and connectivity problems may interrupt online features. We will exercise reasonable care and skill and comply with applicable consumer obligations.
 
-## 8. Privacy
+## 8. Privacy and account deletion
 
-See the [TickWise Privacy Policy](privacy-policy.md) for information about personal data. Privacy questions and account-deletion requests can be sent to **support@shahidrcinnovations.com**. To request deletion, email from the address associated with your TickWise account where possible and clearly state that you want the account deleted. We verify account ownership and confirm the account holder’s request before carrying out deletion. Do not send your password, authenticator code or payment-card details. Account deletion is separate from cancelling a Google Play subscription.
+See the [TickWise Privacy Policy](https://github.com/src1g18/tickwise-privacy/blob/main/privacy-policy.md) for information about personal data. Privacy questions and account-deletion requests can be sent to **support@shahidrcinnovations.com**. To request deletion, email from the address associated with your TickWise account where possible and clearly state that you want the account deleted. We verify account ownership and confirm the account holder’s request before carrying out deletion. Do not send your password, authenticator code or payment-card details. Account deletion is handled manually and is separate from cancelling a Google Play subscription. See the [account and data deletion instructions](https://github.com/src1g18/tickwise-privacy/blob/main/account-deletion.md) for the request process, scope, backup limitations and subscription information.
 
 ## 9. Changes, restrictions and consumer rights
 
