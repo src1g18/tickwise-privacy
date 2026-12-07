@@ -1,12 +1,12 @@
 # TickWise — Terms of Use
 
-> **Draft for review — not yet effective.** Before publication, confirm the legal operator's name and business contact address, the current plan limits and downgrade behaviour, and update the Privacy Policy to cover accounts, cloud sync and subscription processing. Have the final terms reviewed for your intended markets.
+> **Draft for review — not yet effective.** Operator, contact address and support email confirmed on 7 December 2026. Before publication, complete the associated-data and backup-deletion checks, finalise the Privacy Policy, and verify that the app provides an accessible deletion-request route.
 
-Last drafted: 15 November 2026
+Last revised: 7 December 2026
 
 ## 1. About TickWise and these terms
 
-These terms cover the TickWise application and its optional Premium subscription. TickWise is published under the ShahidRC Innovations name. For questions or complaints, contact **support@shahidrcinnovations.com**.
+These terms cover the TickWise application and its optional Premium subscription. TickWise is operated by **ShahidRC Innovations**. Our contact address is **24, Barbanel House, Cephas Street, London, E1 4JL, United Kingdom**, as recorded on our Google Play developer account. For customer support, privacy enquiries and app-related matters, contact **support@shahidrcinnovations.com**, our monitored support mailbox.
 
 Read these terms and the plan information before subscribing. Nothing in these terms removes rights you have under applicable consumer law.
 
@@ -58,7 +58,7 @@ We aim to provide a reliable service, but maintenance and connectivity problems 
 
 ## 8. Privacy
 
-See the [TickWise Privacy Policy](privacy-policy.md) for information about personal data. Privacy questions and account-deletion requests can be sent to **support@shahidrcinnovations.com**.
+See the [TickWise Privacy Policy](privacy-policy.md) for information about personal data. Privacy questions and account-deletion requests can be sent to **support@shahidrcinnovations.com**. To request deletion, email from the address associated with your TickWise account where possible and clearly state that you want the account deleted. We verify account ownership and confirm the account holder’s request before carrying out deletion. Do not send your password, authenticator code or payment-card details. Account deletion is separate from cancelling a Google Play subscription.
 
 ## 9. Changes, restrictions and consumer rights
 
