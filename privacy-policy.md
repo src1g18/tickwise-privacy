@@ -1,12 +1,14 @@
 # TickWise — Privacy Policy
 
-> Release draft. This replaces the earlier no-data-collection description for the account, cloud-sync and subscription version of TickWise. The Play Data safety declaration and in-app deletion-request route must be checked before this draft is made effective.
+Effective date: 7 December 2026
 
-Last revised: 7 December 2026
+This policy covers the features available in your version of TickWise. Account, cloud and subscription processing applies when you use those features.
 
 ## Who operates TickWise
 
 TickWise is operated by **ShahidRC Innovations**. Our contact address is **24, Barbanel House, Cephas Street, London, E1 4JL, United Kingdom**. Contact **support@shahidrcinnovations.com** for customer support, privacy questions and deletion requests. This mailbox is monitored.
+
+[Request account and data deletion](https://github.com/src1g18/tickwise-privacy/blob/main/account-deletion.md)
 
 ## Information used by the app
 
@@ -24,7 +26,16 @@ We use account and content information to provide the features you request, sync
 
 Our backend uses PocketBase hosted by PocketBase Cloud. Google Play provides billing and RevenueCat provides subscription management. Those providers process information necessary for their respective functions. Information submitted to Google Play is also governed by Google's privacy and payment terms.
 
-We process information as needed to provide the requested service, pursue legitimate interests such as service security and support, comply with applicable legal obligations, or act on consent where consent is required. You can contact us about the basis for processing your information and your available choices.
+Our purposes and lawful bases are:
+
+- **Providing the service you request (contract):** creating and maintaining your account, synchronising your chosen content, administering purchases and Premium access, and providing support needed to deliver those features.
+- **Legitimate interests:** protecting accounts and the service against misuse, investigating faults and responding to general enquiries, where those interests are not overridden by your rights.
+- **Legal obligations:** keeping records or responding to requests where applicable law requires us to do so.
+- **Consent:** where a feature or activity requires consent, we will request it for that specific purpose. You may withdraw that consent without affecting processing that was lawful before withdrawal.
+
+You can use available local features without creating an account. Without the information needed for account, cloud or purchase features, we cannot provide those features.
+
+Service-provider processing may take place outside your country. We have not yet confirmed every hosting location and applicable international-transfer arrangement for this deployment. Contact our support mailbox for current information; this policy does not represent that all data stays in the UK.
 
 ## Local storage, permissions and security
 
@@ -36,15 +47,17 @@ TickWise's configured cloud endpoint uses HTTPS. Account access controls are use
 
 ## Retention and account deletion
 
-We retain account and synchronised information to provide the service while it is needed for those purposes. You may request deletion by emailing **support@shahidrcinnovations.com**, preferably from the address associated with your TickWise account. State that you wish to delete your account and associated data, or identify the particular data you want deleted.
+We retain account and synchronised information while it is needed to provide your account and the features you use. Retention is assessed by whether the account or service remains in use, whether a deletion request has been received, whether a support issue remains unresolved, and whether a specific legal or security reason requires a record to be retained. Support correspondence is kept as needed to handle the enquiry and any related dispute or obligation. You may request deletion by emailing **support@shahidrcinnovations.com**, preferably from the address associated with your TickWise account. State that you wish to delete your account and associated data, or identify the particular data you want deleted.
 
-We verify account ownership and confirm the request before carrying out deletion. After verifying your request, we delete your account and associated data without undue delay. Backup copies may remain temporarily; contact **support@shahidrcinnovations.com** for details about their removal. This policy does not promise immediate deletion from every backup copy.
+Deletion is handled manually. We verify account ownership and confirm the request before carrying out deletion. Full instructions are available on our [account and data deletion page](https://github.com/src1g18/tickwise-privacy/blob/main/account-deletion.md). After verifying your request, we delete your account and associated data without undue delay. Backup copies may remain temporarily, and the backup retention period for this deployment has not yet been confirmed; contact **support@shahidrcinnovations.com** for details about their removal. This policy does not promise immediate deletion from every backup copy.
 
 Where applicable law requires particular records to be retained, we will explain the relevant exception in responding to your request. Google Play may retain transaction records under its own legal obligations and policies. Deleting your TickWise account does not automatically cancel your Google Play subscription; manage cancellation separately in Google Play.
 
 ## Your privacy rights
 
-Depending on applicable law, you may request access, correction, deletion, restriction or portability of your personal information, or object to certain processing. Where processing relies on consent, you may withdraw that consent. Contact our support mailbox to exercise these rights. You may also raise a concern with the UK Information Commissioner's Office or your local data-protection authority.
+Depending on applicable law, you may request access, correction, deletion, restriction or portability of your personal information, or object to certain processing. Where processing relies on consent, you may withdraw that consent. Contact our support mailbox to exercise these rights. **You may object to processing based on legitimate interests.** Explain your circumstances when contacting us so that we can assess your request.
+
+You may also raise a concern with the [UK Information Commissioner's Office](https://ico.org.uk/make-a-complaint/) or your local data-protection authority.
 
 ## Children and changes
 
