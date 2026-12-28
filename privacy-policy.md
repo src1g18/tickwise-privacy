@@ -1,6 +1,6 @@
 # TickWise — Privacy Policy
 
-Effective date: 7 December 2026
+Effective date: 28 December 2026
 
 This policy covers the features available in your version of TickWise. Account, cloud and subscription processing applies when you use those features.
 
@@ -36,6 +36,16 @@ Our purposes and lawful bases are:
 You can use available local features without creating an account. Without the information needed for account, cloud or purchase features, we cannot provide those features.
 
 Service-provider processing may take place outside your country. We have not yet confirmed every hosting location and applicable international-transfer arrangement for this deployment. Contact our support mailbox for current information; this policy does not represent that all data stays in the UK.
+
+## Advertising and privacy choices
+
+When advertising is enabled in your version of TickWise, the Free version uses Google AdMob to display banner adverts. Premium access hides adverts.
+
+Google's Mobile Ads SDK and advertising partners may process IP addresses (including an estimate of general location), device identifiers such as the Android advertising ID or app set ID, app and advertising interactions, and diagnostic information. This processing supports advertising delivery and measurement, analytics, and fraud prevention. The data used and partners involved depend on your choices and the advertising configuration.
+
+TickWise uses Google's User Messaging Platform to request and manage applicable advertising consent. Where a consent message is required, it offers choices to consent, decline consent or manage options. Advertising is requested only when the consent platform reports that ad requests are permitted. Declining consent does not necessarily remove all adverts; available advertising depends on your choices and applicable requirements. Where available, you can reopen advertising privacy options in the app to review or change your choices.
+
+The consent message identifies advertising partners and their purposes. For information about Google's processing, see [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). You can also manage your advertising ID through supported Android privacy settings.
 
 ## Local storage, permissions and security
 
